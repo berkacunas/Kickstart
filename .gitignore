@@ -1,0 +1,18 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Dependency directories (Go doesn't usually need these uploaded)
+vendor/
+
+# Local environment / IDE
+.vscode/
+bin/
+internal/
+
+# OS generated files
+.DS_Store
+Thumbs.db
