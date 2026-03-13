@@ -1,0 +1,16 @@
+Kickstart
+Copyright 2026 Berk Acunas
+
+This product includes software developed by the following projects:
+
+* Bubble Tea (https://github.com/charmbracelet/bubbletea)
+  Copyright (c) 2020-2026 Charmbracelet, Inc.
+  License: MIT
+
+* Lip Gloss (https://github.com/charmbracelet/lipgloss)
+  Copyright (c) 2020-2026 Charmbracelet, Inc.
+  License: MIT
+
+* gopsutil (https://github.com/shirou/gopsutil)
+  Copyright (c) 2014, WAKAYAMA Shirou
+  License: BSD-3-Clause
